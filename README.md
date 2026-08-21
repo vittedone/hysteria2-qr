@@ -56,7 +56,3 @@ The script prints the absolute path of the generated PNG
 
 - `.env` — your real connection URI
 - `*.png` — generated QR images (they encode the URI!)
-
-## License
-
-MIT#

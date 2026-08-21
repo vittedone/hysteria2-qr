@@ -1,0 +1,15 @@
+# Secrets & generated artifacts (QR images encode the URI!)
+*.png
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+hy2://Admin:486dea6de6da826233c0073ce47a419f@panelvitt.mooo.com:443?sni=panelvitt.mooo.com&alpn=h3&insecure=0&allowInsecure=0#Admin
